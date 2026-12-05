@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-### 🔭 I'm currently working on<br>- Building full-stack web development projects.<br>- Exploring AI-powered applications.<br><br>### 👯 I'm looking to collaborate on<br>- Open-source projects.<br>- Full-stack development and AI/ML projects.<br><br>### 🤝 I'm looking for help with<br>- Backend development and system design.<br>- Building scalable applications.<br><br>### 🌱 I'm currently learning<br>- Data Structures and Algorithms.<br>- Backend Development, AI & Generative AI.<br>- Advanced AI/ML.<br><br>### 💬 Ask me about<br>- Java, Python, JavaScript.<br>- React, Node.js, MongoDB.<br>- DSA and Web Development.<br><br>### ⚡ Fun fact<br>- I love turning creative ideas into real-world projects! 🚀
+### 🔭 I'm currently working on<br>- Building full-stack web development projects.<br>- Exploring AI-powered applications.<br><br> 👯 I'm looking to collaborate on<br>- Open-source projects.<br>- Full-stack development and AI/ML projects.<br><br>🤝 I'm looking for help with<br>- Backend development and system design.<br>- Building scalable applications.<br><br> 🌱 I'm currently learning<br>- Data Structures and Algorithms.<br>- Backend Development, AI & Generative AI.<br>- Advanced AI/ML.<br><br>### 💬 Ask me about<br>- Java, Python, JavaScript.<br>- React, Node.js, MongoDB.<br>- DSA and Web Development.<br><br> ⚡ Fun fact<br>- I love turning creative ideas into real-world projects! 🚀
 
 
 ## 🌐 Socials:
